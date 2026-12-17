@@ -1,0 +1,239 @@
+[
+  {
+    "slug": "fieldnote-coffee",
+    "title": "Fieldnote Coffee",
+    "categoryId": "branding",
+    "type": "Brand identity system · Demo concept",
+    "demo": true,
+    "featured": true,
+    "palette": ["#F1E7D6", "#1B1410", "#D9482B", "#2F5D50"],
+    "summary": "A notebook-inspired identity for an imaginary specialty coffee roaster.",
+    "role": "Concept, identity design, packaging",
+    "deliverables": ["Logo suite", "Colour & type system", "Packaging", "Stationery", "Social templates"],
+    "tools": ["Adobe Illustrator", "Adobe Photoshop"],
+    "overview": "Demonstration project. A fictional brief for a small coffee roaster that wants to feel warm, curious and craft-led without looking like every other café brand.",
+    "objective": "Create a flexible identity that works on a bag, a cup, a menu and a phone screen, and that a small team could apply consistently without a brand manager.",
+    "concept": "Every coffee origin is a field note: a short, honest record of where it came from. The identity borrows the language of notebooks — margins, underlines and handwritten labels — and sets it in a confident modern grotesque.",
+    "process": [
+      { "title": "Research & mood", "body": "Collected references from notebooks, stamps and coffee labels, then defined three directions with a shared set of rules." },
+      { "title": "Sketching the mark", "body": "Explored monograms and simple geometry on paper before moving to vector, testing each mark at favicon size." },
+      { "title": "System & rollout", "body": "Built the colour palette, type hierarchy and pattern, then applied them across packaging, stationery and social." }
+    ],
+    "cover": { "alt": "Fieldnote Coffee logo on a cream background", "aspect": "landscape", "art": { "motif": "logo", "text": "Fieldnote", "seed": 3 } },
+    "blocks": [
+      { "type": "full", "image": { "alt": "Fieldnote brand pattern", "aspect": "wide", "caption": "Brand pattern built from the logo geometry", "art": { "motif": "pattern", "seed": 5 } } },
+      { "type": "pair", "images": [
+        { "alt": "Fieldnote primary logo", "aspect": "portrait", "caption": "Primary logo", "art": { "motif": "logo", "text": "Fieldnote", "seed": 1 } },
+        { "alt": "Fieldnote poster", "aspect": "portrait", "caption": "Poster: Slow mornings", "art": { "motif": "poster", "text": "Slow mornings", "sub": "Demo artwork", "seed": 2 } }
+      ] },
+      { "type": "compare", "beforeLabel": "Early direction", "afterLabel": "Final mark",
+        "before": { "alt": "Early logo direction", "aspect": "square", "art": { "motif": "logo", "text": "Fieldnote", "seed": 7 } },
+        "after": { "alt": "Final logo mark", "aspect": "square", "art": { "motif": "logo", "text": "Fieldnote", "seed": 3 } } },
+      { "type": "trio", "images": [
+        { "alt": "Fieldnote social post", "aspect": "square", "caption": "Social template", "art": { "motif": "social", "seed": 4 } },
+        { "alt": "Fieldnote coffee bag", "aspect": "square", "caption": "Coffee bag", "art": { "motif": "packaging", "text": "Fieldnote", "sub": "Origin No. 01", "seed": 2 } },
+        { "alt": "Fieldnote business cards", "aspect": "square", "caption": "Stationery", "art": { "motif": "mockup", "text": "Fieldnote", "seed": 1 } }
+      ] },
+      { "type": "full", "image": { "alt": "Fieldnote stationery mockup", "aspect": "wide", "caption": "Stationery applications", "art": { "motif": "mockup", "text": "Fieldnote", "seed": 6 } } }
+    ]
+  },
+  {
+    "slug": "sunday-social-kit",
+    "title": "Sunday Social Kit",
+    "categoryId": "social",
+    "type": "Social media templates · Demo concept",
+    "demo": true,
+    "featured": true,
+    "palette": ["#FFE45E", "#111111", "#FF4B2B", "#2F4BFF"],
+    "summary": "A flexible set of post and story templates for a fictional lifestyle page.",
+    "role": "Template design, grid planning",
+    "deliverables": ["Feed templates", "Story templates", "Highlight covers"],
+    "tools": ["Adobe Photoshop", "Adobe Illustrator"],
+    "overview": "Demonstration project. A fictional weekly-content page needed templates that stay recognisable while the content changes every day.",
+    "objective": "Design a modular kit that looks good as a single post and as part of the profile grid.",
+    "concept": "A bright, high-contrast block system: big type, one accent shape and plenty of breathing room, so a non-designer can swap the text and keep the look.",
+    "process": [
+      { "title": "Grid planning", "body": "Planned the profile grid first, then designed each template to alternate colour and density." },
+      { "title": "Template rules", "body": "Wrote short rules for margins, type sizes and shape placement so the kit stays consistent." }
+    ],
+    "cover": { "alt": "Sunday social story template", "aspect": "portrait", "art": { "motif": "social", "text": "Sunday", "seed": 8 } },
+    "blocks": [
+      { "type": "trio", "images": [
+        { "alt": "Story template 1", "aspect": "portrait", "caption": "Story — quote", "art": { "motif": "social", "text": "Sunday", "seed": 8 } },
+        { "alt": "Story template 2", "aspect": "portrait", "caption": "Story — announcement", "art": { "motif": "social", "text": "Brunch", "seed": 9 } },
+        { "alt": "Story template 3", "aspect": "portrait", "caption": "Story — list", "art": { "motif": "social", "text": "Top 5", "seed": 10 } }
+      ] },
+      { "type": "full", "image": { "alt": "Profile grid preview", "aspect": "wide", "caption": "Profile grid preview", "art": { "motif": "pattern", "seed": 14 } } },
+      { "type": "pair", "images": [
+        { "alt": "Feed post 1", "aspect": "square", "caption": "Feed post", "art": { "motif": "social", "text": "Hello", "seed": 15 } },
+        { "alt": "Feed post 2", "aspect": "square", "caption": "Feed post", "art": { "motif": "social", "text": "Weekend", "seed": 16 } }
+      ] }
+    ]
+  },
+  {
+    "slug": "trailhead-app",
+    "title": "Trailhead — Hiking App",
+    "categoryId": "uiux",
+    "type": "Mobile app UI/UX · Demo concept",
+    "demo": true,
+    "featured": true,
+    "palette": ["#EEF1E6", "#17251B", "#2FBF71", "#FF9F1C"],
+    "summary": "Screens and user flow for an imaginary hiking companion app.",
+    "role": "UX flow, wireframes, UI design, prototype",
+    "deliverables": ["User flow", "Wireframes", "UI screens", "Clickable prototype"],
+    "tools": ["Figma"],
+    "overview": "Demonstration project. A fictional app that helps beginners find a trail, check conditions and track a hike.",
+    "objective": "Make the first hike feel easy: find a suitable trail in under three taps and understand its difficulty at a glance.",
+    "concept": "A calm, high-contrast interface with large tap targets and one clear action per screen, designed to stay readable outdoors in bright light.",
+    "process": [
+      { "title": "Flow & wireframes", "body": "Mapped the main journey from discovery to starting a hike, then tested low-fidelity wireframes for clarity." },
+      { "title": "UI design", "body": "Built a small component library — buttons, cards, tags and a tab bar — to keep screens consistent." },
+      { "title": "Prototype", "body": "Linked the screens into a clickable prototype to check the flow end to end." }
+    ],
+    "cover": { "alt": "Trailhead app home screen", "aspect": "portrait", "art": { "motif": "ui", "text": "Trailhead", "seed": 71 } },
+    "blocks": [
+      { "type": "trio", "images": [
+        { "alt": "Discover screen", "aspect": "portrait", "caption": "Discover", "art": { "motif": "ui", "text": "Discover", "seed": 71 } },
+        { "alt": "Trail details screen", "aspect": "portrait", "caption": "Trail details", "art": { "motif": "ui", "text": "Trail", "seed": 72 } },
+        { "alt": "Tracking screen", "aspect": "portrait", "caption": "Live tracking", "art": { "motif": "ui", "text": "Track", "seed": 73 } }
+      ] },
+      { "type": "full", "image": { "alt": "Trailhead web dashboard", "aspect": "wide", "caption": "Web companion dashboard", "art": { "motif": "ui", "text": "Dashboard", "seed": 74 } } },
+      { "type": "compare", "beforeLabel": "Wireframe", "afterLabel": "Final UI",
+        "before": { "alt": "Wireframe of the home screen", "aspect": "portrait", "art": { "motif": "ui", "text": "Wireframe", "seed": 75, "colors": ["#F4F4F4", "#9A9A9A", "#CFCFCF", "#BDBDBD"] } },
+        "after": { "alt": "Final home screen", "aspect": "portrait", "art": { "motif": "ui", "text": "Trailhead", "seed": 71 } } }
+    ]
+  },
+  {
+    "slug": "loop-logo-animations",
+    "title": "Loop Logo Animations",
+    "categoryId": "motion",
+    "type": "Motion graphics · Demo concept",
+    "demo": true,
+    "featured": true,
+    "palette": ["#0B0B14", "#F5F5F7", "#7C4DFF", "#00E5A0"],
+    "summary": "Short looping logo and kinetic-type animations for a fictional brand.",
+    "role": "Storyboard, animation, sound sync",
+    "deliverables": ["Logo reveal", "Kinetic type loop", "Social motion bumpers"],
+    "tools": ["Adobe After Effects", "Adobe Illustrator"],
+    "overview": "Demonstration project. A set of short motion pieces that give a static brand identity movement and personality.",
+    "objective": "Create clean, loopable animations that stay under five seconds and work with sound off.",
+    "concept": "Simple shapes with confident easing: elements slide, snap and settle with a consistent rhythm so every piece feels like part of the same family.",
+    "process": [
+      { "title": "Storyboard", "body": "Sketched key frames for each animation to plan timing and transitions before opening the timeline." },
+      { "title": "Animation", "body": "Animated shapes and type with a shared easing curve and a fixed beat so the pieces match." },
+      { "title": "Export & loop", "body": "Checked the loop point and exported formats for social, web and presentations." }
+    ],
+    "videoUrl": "",
+    "cover": { "alt": "Logo animation frame", "aspect": "landscape", "art": { "motif": "motion", "text": "Loop", "seed": 81 } },
+    "blocks": [
+      { "type": "full", "image": { "alt": "Logo reveal key frames", "aspect": "wide", "caption": "Logo reveal — key frames", "art": { "motif": "motion", "text": "Loop", "seed": 82 } } },
+      { "type": "trio", "images": [
+        { "alt": "Kinetic type frame one", "aspect": "square", "caption": "Kinetic type — frame 1", "art": { "motif": "type", "text": "Loop", "seed": 83 } },
+        { "alt": "Kinetic type frame two", "aspect": "square", "caption": "Kinetic type — frame 2", "art": { "motif": "motion", "text": "Loop", "seed": 84 } },
+        { "alt": "Kinetic type frame three", "aspect": "square", "caption": "Kinetic type — frame 3", "art": { "motif": "logo", "text": "Loop", "seed": 85 } }
+      ] },
+      { "type": "pair", "images": [
+        { "alt": "Bumper frame one", "aspect": "landscape", "caption": "Bumper A", "art": { "motif": "motion", "text": "Bumper", "seed": 86 } },
+        { "alt": "Bumper frame two", "aspect": "landscape", "caption": "Bumper B", "art": { "motif": "motion", "text": "Bumper", "seed": 87 } }
+      ] }
+    ]
+  },
+  {
+    "slug": "coastline-travel-short",
+    "title": "Coastline — Travel Short",
+    "categoryId": "video",
+    "type": "Video editing · Demo concept",
+    "demo": true,
+    "featured": false,
+    "palette": ["#101820", "#F2F2F2", "#FEE715", "#E4572E"],
+    "summary": "A 60-second travel edit with pacing, colour grade and titles.",
+    "role": "Editing, colour grading, titles",
+    "deliverables": ["60-second edit", "Vertical cut", "Title cards"],
+    "tools": ["Adobe Premiere Pro", "Adobe After Effects"],
+    "overview": "Demonstration project. A short travel edit that shows pacing, rhythm and clean finishing on a simple brief.",
+    "objective": "Turn a pile of raw clips into a tight, watchable story that works horizontally and vertically.",
+    "concept": "Cut on the beat, keep shots short and let the colour grade do the storytelling — warm highlights against deep teal shadows.",
+    "process": [
+      { "title": "Selects & rough cut", "body": "Reviewed all footage, picked the strongest shots and assembled a rough sequence." },
+      { "title": "Rhythm & sound", "body": "Tightened the edit to the music and added simple sound design for transitions." },
+      { "title": "Grade & titles", "body": "Applied a consistent grade, added title cards and exported horizontal and vertical versions." }
+    ],
+    "videoUrl": "",
+    "cover": { "alt": "Coastline edit still frame", "aspect": "wide", "art": { "motif": "video", "text": "Coastline", "seed": 91 } },
+    "blocks": [
+      { "type": "full", "image": { "alt": "Editing timeline", "aspect": "wide", "caption": "Timeline overview", "art": { "motif": "video", "text": "Timeline", "seed": 92 } } },
+      { "type": "compare", "beforeLabel": "Raw footage", "afterLabel": "Graded cut",
+        "before": { "alt": "Raw footage frame", "aspect": "landscape", "art": { "motif": "video", "text": "Raw", "seed": 93, "colors": ["#4A4A4A", "#EDEDED", "#9B9B9B", "#7A7A7A"] } },
+        "after": { "alt": "Graded frame", "aspect": "landscape", "art": { "motif": "video", "text": "Graded", "seed": 93 } } },
+      { "type": "trio", "images": [
+        { "alt": "Title card one", "aspect": "portrait", "caption": "Vertical cut — title", "art": { "motif": "video", "text": "Coast", "seed": 94 } },
+        { "alt": "Title card two", "aspect": "portrait", "caption": "Vertical cut — scene", "art": { "motif": "video", "text": "Sea", "seed": 95 } },
+        { "alt": "Title card three", "aspect": "portrait", "caption": "Vertical cut — end card", "art": { "motif": "video", "text": "End", "seed": 96 } }
+      ] }
+    ]
+  },
+  {
+    "slug": "orbit-logo-collection",
+    "title": "Orbit Logo Collection",
+    "categoryId": "branding",
+    "type": "Logo set · Demo concept",
+    "demo": true,
+    "featured": false,
+    "palette": ["#F5F3EE", "#111111", "#2F4BFF", "#FF4B2B"],
+    "summary": "Six simple geometric marks for fictional small businesses.",
+    "role": "Logo design",
+    "deliverables": ["6 logo marks", "Colour & mono versions"],
+    "tools": ["Adobe Illustrator"],
+    "overview": "Demonstration project. A set of logo exercises focused on strong silhouettes and tidy construction.",
+    "objective": "Design marks that stay readable at small sizes and in one colour.",
+    "concept": "Start from circles, squares and arcs, then reduce until each mark holds a single idea.",
+    "process": [
+      { "title": "Reduction", "body": "Sketched many variations, then removed detail until the idea was still clear at 24 px." }
+    ],
+    "cover": { "alt": "Orbit logo mark", "aspect": "square", "art": { "motif": "logo", "text": "Orbit", "seed": 41 } },
+    "blocks": [
+      { "type": "trio", "images": [
+        { "alt": "Logo one", "aspect": "square", "art": { "motif": "logo", "text": "Orbit", "seed": 41 } },
+        { "alt": "Logo two", "aspect": "square", "art": { "motif": "logo", "text": "Halo", "seed": 42 } },
+        { "alt": "Logo three", "aspect": "square", "art": { "motif": "logo", "text": "Tilt", "seed": 43 } }
+      ] },
+      { "type": "full", "image": { "alt": "Orbit typographic lockup", "aspect": "wide", "caption": "Wordmark exploration", "art": { "motif": "type", "text": "Orbit", "seed": 2 } } },
+      { "type": "pair", "images": [
+        { "alt": "Logo four", "aspect": "landscape", "art": { "motif": "logo", "text": "Nova", "seed": 44 } },
+        { "alt": "Logo five", "aspect": "landscape", "art": { "motif": "logo", "text": "Plum", "seed": 45 } }
+      ] }
+    ]
+  },
+  {
+    "slug": "summer-splash-campaign",
+    "title": "Summer Splash Campaign",
+    "categoryId": "social",
+    "type": "Social campaign visuals · Demo concept",
+    "demo": true,
+    "featured": false,
+    "palette": ["#0FA3A3", "#0B132B", "#FFB400", "#FF6F59"],
+    "summary": "A bright seasonal social campaign for a fictional soft-drink brand.",
+    "role": "Key visual, ad layouts",
+    "deliverables": ["Key visual", "Story ads", "Feed ads"],
+    "tools": ["Adobe Photoshop", "Adobe Illustrator"],
+    "overview": "Demonstration project. A fictional summer campaign requiring one idea that scales across feed, story and banner formats.",
+    "objective": "Deliver a single, instantly readable key visual and adapt it to several formats.",
+    "concept": "Big colour, big type and one splash of contrast. The layout leaves room for the product and the message to breathe.",
+    "process": [
+      { "title": "Key visual first", "body": "Locked the main visual, then adapted the layout to each format while keeping the focal point." }
+    ],
+    "cover": { "alt": "Summer Splash key visual", "aspect": "landscape", "art": { "motif": "poster", "text": "Summer Splash", "sub": "Demo campaign", "seed": 51 } },
+    "blocks": [
+      { "type": "pair", "images": [
+        { "alt": "Campaign poster", "aspect": "portrait", "caption": "Poster", "art": { "motif": "poster", "text": "Summer Splash", "sub": "Demo campaign", "seed": 52 } },
+        { "alt": "Campaign story ad", "aspect": "portrait", "caption": "Story ad", "art": { "motif": "social", "text": "Splash", "seed": 53 } }
+      ] },
+      { "type": "full", "image": { "alt": "Campaign banner", "aspect": "wide", "caption": "Banner layout", "art": { "motif": "type", "text": "Summer Splash", "seed": 4 } } },
+      { "type": "trio", "images": [
+        { "alt": "Social ad one", "aspect": "square", "art": { "motif": "social", "text": "Cool", "seed": 54 } },
+        { "alt": "Can mockup", "aspect": "square", "art": { "motif": "packaging", "text": "Splash", "sub": "Demo", "seed": 55 } },
+        { "alt": "Social ad two", "aspect": "square", "art": { "motif": "social", "text": "Fresh", "seed": 56 } }
+      ] }
+    ]
+  }
+]

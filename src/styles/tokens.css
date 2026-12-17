@@ -1,0 +1,53 @@
+/* Design tokens — Mario Atef portfolio */
+:root {
+  /* Colour */
+  --paper: #f4f2ed;
+  --paper-2: #ebe8e0;
+  --ink: #0f0f10;
+  --ink-2: #55524c;
+  --line: rgba(15, 15, 16, 0.14);
+  --signal: #ff4b2b;
+  --cobalt: #2f4bff;
+  --focus: #2f4bff;
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-md: clamp(1.125rem, 1.4vw, 1.375rem);
+  --fs-lg: clamp(1.5rem, 2.4vw, 2.25rem);
+  --fs-xl: clamp(2.25rem, 5vw, 4.5rem);
+  --fs-2xl: clamp(3rem, 8vw, 8rem);
+  --fs-hero: clamp(4.5rem, 14vw, 14.5rem);
+
+  /* Spacing (4px base) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 6rem;
+  --s-10: 9rem;
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 3.4vw, 3rem);
+  --maxw: 1520px;
+  --header-h: 72px;
+
+  /* Shape & depth */
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(15, 15, 16, 0.06), 0 14px 32px -16px rgba(15, 15, 16, 0.28);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 600ms;
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "social", "label": "Social Media Design", "short": "Social Media" },
+  { "id": "branding", "label": "Brand Identity & Branding", "short": "Branding" },
+  { "id": "uiux", "label": "UI/UX Design", "short": "UI/UX" },
+  { "id": "video", "label": "Video Editing", "short": "Video Editing" },
+  { "id": "motion", "label": "Motion Graphics", "short": "Motion Graphics" }
+]

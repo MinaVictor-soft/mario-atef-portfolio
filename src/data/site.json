@@ -1,0 +1,44 @@
+{
+  "name": "Mario Atef",
+  "role": "Junior Graphic Designer",
+  "tagline": "Brand identity, social media, UI/UX, video and motion — designed with careful type, clear grids and finished details.",
+  "intro": "I'm a junior graphic designer who enjoys turning a short brief into something clear, memorable and well crafted. I'm looking to join a team where I can keep learning and contribute from day one.",
+  "availability": "Open to junior graphic design roles",
+  "location": "[City, Country]",
+  "email": "hello@marioatef.example",
+  "cv": { "url": "", "fileName": "Mario-Atef-CV.pdf" },
+  "social": [
+    { "label": "LinkedIn", "handle": "linkedin.com/in/your-handle", "url": "https://www.linkedin.com/" },
+    { "label": "Behance", "handle": "behance.net/your-handle", "url": "https://www.behance.net/" },
+    { "label": "Instagram", "handle": "@your.handle", "url": "https://www.instagram.com/" }
+  ],
+  "about": {
+    "statement": "I turn briefs into clear, memorable visuals.",
+    "bio": [
+      "Sample copy: I'm a junior graphic designer with a focus on visual identity, typography and layout. I like projects where a simple idea is pushed through every detail until it feels inevitable.",
+      "Sample copy: I enjoy working across print and digital, from a logo mark to a social campaign, and I care about delivering files that are tidy, consistent and ready to use."
+    ],
+    "education": {
+      "school": "[University / Institute name]",
+      "program": "[Degree or programme]",
+      "period": "[Start – End year]"
+    },
+    "interests": ["Brand identity", "Social media design", "UI/UX design", "Video editing & motion graphics"],
+    "objective": "Sample copy: to join a design team as a junior designer, learn from experienced art directors, and grow into a reliable, versatile creative."
+  },
+  "skills": [
+    "Brand identity & logo design",
+    "Social media design",
+    "UI/UX design",
+    "Video editing",
+    "Motion graphics",
+    "Typography & layout"
+  ],
+  "software": [
+    { "code": "Ps", "name": "Adobe Photoshop" },
+    { "code": "Ai", "name": "Adobe Illustrator" },
+    { "code": "Fg", "name": "Figma" },
+    { "code": "Pr", "name": "Adobe Premiere Pro" },
+    { "code": "Ae", "name": "Adobe After Effects" }
+  ]
+}
